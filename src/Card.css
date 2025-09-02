@@ -1,0 +1,64 @@
+.pricing {
+  max-width: 350px;
+  margin: 20px auto;
+  background-color: #fff;
+  box-shadow: 0 0 10px #ccc;
+  padding: 20px;
+  text-align: left;
+  border-radius: 8px;
+  transition: box-shadow 0.2s;
+}
+
+.pricing:hover {
+  box-shadow: 0 4px 20px #bbb;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-size: 18px;
+  color: green;
+  margin-bottom: 12px;
+}
+
+.features {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 16px;
+}
+
+.features li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.features li:last-child {
+  border-bottom: none;
+}
+
+.btn {
+  background: blue;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  margin-top: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background: darkblue;
+}
+
+@media (max-width: 500px) {
+  .pricing {
+    max-width: 95vw;
+    padding: 10px;
+  }
+}
